@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-# Hi there, I'm [Pundreek Saurabh Srivastava](https://github.com/pundreek-saurabh) 👋
+# Hi there, I'm [Pundreek](https://github.com/pundreek-saurabh) 👋
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Full+Stack+Software+Engineer;Backend+%26+Database+Optimization+Specialist;Learning+Agentic+AI;Passionate+about+Scalable+Software+Systems)](https://git.io/typing-svg)
 
